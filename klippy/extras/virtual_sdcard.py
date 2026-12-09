@@ -270,6 +270,7 @@ class VirtualSD:
         fields = (
             ("layer_count", r"LAYER_COUNT|total layer number|total layers count|total_layers", r"\d{1,9}", int),
             ("layer_height", r"layer[ _]height", number, float),
+            ("first_layer_height", r"first_layer_height|initial_layer_print_height|MINZ", number, float),
             ("object_height", r"max_z_height|object_height|MAXZ", number, float),
         )
         metadata = {}
